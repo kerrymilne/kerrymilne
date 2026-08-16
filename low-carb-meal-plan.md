@@ -184,23 +184,58 @@ The cheese and almond one is the fat-heavy option. Use it on days that come in u
 
 ## Shopping list
 
-Approximate Perth prices, August 2026. Expect the total to land somewhere around $190–220 for the week — high protein eating at 180g/day is not cheap, and poultry plus eggs is the cheapest way to get there.
+Grouped by store category, in roughly the order you walk a Woolworths. Approximate Perth prices, August 2026.
 
-### Meat, poultry and seafood
+### 1. Fresh produce — ~$85
+
+| Item | Qty | Approx |
+|---|---|---|
+| Baby spinach 280g | 2 | $4.50 ea |
+| Zucchini | 1.5kg | $9.00 |
+| Broccoli | 2 heads | $5.00 |
+| Cauliflower, whole | 1 | $5.00 |
+| Capsicum | 4 | $2.50 ea |
+| Cos lettuce | 2 | $3.50 ea |
+| Continental cucumber | 3 | $2.00 ea |
+| Cherry tomatoes 250g | 2 | $4.00 ea |
+| Brown onions 1kg | 1 | $3.50 |
+| Garlic | 1 bulb | $1.50 |
+| Lemons | 3 | $1.00 ea |
+| Limes | 2 | $1.20 ea |
+| Coleslaw mix 250g | 2 | $3.50 ea |
+| Fresh mint | 1 bunch | $3.00 |
+| Fresh coriander | 1 bunch | $3.00 |
+| Butternut pumpkin ~500g | 1 | $4.00 |
+
+### 2. Deli — ~$11
+
+| Item | Qty | Approx |
+|---|---|---|
+| Sliced roast chicken 200g | 1 | $6.00 |
+| Tzatziki 200g | 1 | $4.50 |
+
+### 3. Meat and poultry — ~$64
 
 | Item | Qty | Approx |
 |---|---|---|
 | Woolworths RSPCA Approved Chicken Mince 1kg | 2 | $10.50 ea |
 | Turkey mince 500g (Ingham's or Woolworths) | 1 | $9.00 |
 | Whole RSPCA approved chicken ~1.7kg | 1 | $12.00 |
-| Chicken thigh fillets 500g (Saturday swap, optional) | 1 | $8.00 |
-| Lamb loin chops 400g (optional) | 1 | $14.00 |
+| Chicken thigh fillets 500g — optional Saturday swap | 1 | $8.00 |
+| Lamb loin chops 400g — optional | 1 | $14.00 |
+
+Without the two optional lines this category is $42.
+
+### 4. Seafood and freezer — ~$48
+
+| Item | Qty | Approx |
+|---|---|---|
 | Frozen salmon portions 400g | 1 | $16.00 |
 | Frozen raw banana prawns 500g | 1 | $18.00 |
-| Tuna in springwater 95g | 4 | $1.60 ea |
-| Deli sliced roast chicken 200g | 1 | $6.00 |
+| Frozen cauliflower rice 500g | 2 | $4.00 ea |
+| Frozen mixed berries 500g | 1 | $6.00 |
 
-### Dairy and eggs
+### 5. Dairy and eggs — ~$73
 
 | Item | Qty | Approx |
 |---|---|---|
@@ -212,49 +247,50 @@ Approximate Perth prices, August 2026. Expect the total to land somewhere around
 | Parmesan 120g | 1 | $7.00 |
 | Butter 250g | 1 | $6.00 |
 | Thickened cream 300ml | 1 | $3.50 |
-| Tzatziki 200g | 1 | $4.50 |
 
-Chobani Protein 900g is the alternative if the Woolworths tub isn't there. It's a few dollars more.
+Chobani Protein 900g is the alternative if the Woolworths tub isn't there. A few dollars more.
 
-### Produce
+### 6. Pantry and canned — ~$47
 
-| Item | Qty |
+Mostly one-off. Only the tomatoes and passata get used up in the week.
+
+| Item | Qty | Approx |
+|---|---|---|
+| Diced tomatoes 400g | 1 | $1.50 |
+| Passata 700g | 1 | $3.00 |
+| Olive oil 750ml | 1 | $9.00 |
+| Whole egg mayonnaise | 1 | $5.00 |
+| Fish sauce | 1 | $4.00 |
+| Almonds 400g | 1 | $12.00 |
+| Dried oregano, smoked paprika, chilli flakes | 3 | ~$4 ea |
+
+### 7. Health foods — ~$50
+
+| Item | Qty | Approx |
+|---|---|---|
+| Whey protein isolate 1kg (check Yokine stock) | 1 | $50.00 |
+
+Lasts about a month at the rate this plan uses it.
+
+### What it actually costs
+
+| | Approx |
 |---|---|
-| Baby spinach 280g | 2 |
-| Zucchini | 1.5kg |
-| Broccoli | 2 heads |
-| Cauliflower | 1 whole |
-| Frozen cauliflower rice 500g | 2 |
-| Capsicum | 4 |
-| Cos lettuce | 2 |
-| Continental cucumber | 3 |
-| Cherry tomatoes 250g | 2 |
-| Brown onions 1kg | 1 |
-| Garlic | 1 bulb |
-| Lemons | 3 |
-| Limes | 2 |
-| Frozen mixed berries 500g | 1 |
-| Coleslaw mix 250g | 2 |
-| Fresh mint | 1 bunch |
-| Fresh coriander | 1 bunch |
-| Butternut pumpkin ~500g | 1 |
+| Weekly perishables — categories 1 to 5 | **~$281** |
+| Same, skipping the lamb and the spare thigh fillets | **~$259** |
+| First shop, including pantry and whey | **~$378** |
 
-Frozen berries over fresh punnets — about a third the price and they work fine stirred through yoghurt.
+I put $190–220 in the first version of this plan and that was too low. Once you add up three dozen eggs, three yoghurt tubs and this volume of vegetables, the perishables alone come to about $280. Eating 180g of protein a day is the reason.
 
-### Pantry
+To get a week under $220, in the order that costs you least:
 
-| Item | Qty |
-|---|---|
-| Diced tomatoes 400g | 1 |
-| Passata 700g | 1 |
-| Olive oil | 1 |
-| Whole egg mayonnaise | 1 |
-| Fish sauce | 1 |
-| Almonds 400g | 1 |
-| Whey protein isolate (check availability) | 1 |
-| Dried oregano, smoked paprika, chilli flakes | |
+- Skip the lamb and the spare thigh fillets — saves $22
+- Swap the prawns for another 500g of chicken mince — saves $8
+- Cut the deli chicken and tzatziki, use boiled eggs for that snack — saves $10.50
+- Two yoghurt tubs instead of three, cover the gap with whey — saves $6
+- One punnet of cherry tomatoes, one herb bunch instead of two — saves $7
 
----
+That lands around $215 and costs you the Saturday lamb and one snack option.
 
 ## Swaps and rules of thumb
 
